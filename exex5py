@@ -1,0 +1,22 @@
+vendas = (1500, 2300, 1800, 2900, 3200, 2100, 1700)
+
+maior = max(vendas)
+menor = min(vendas)
+
+soma = 0
+
+for venda in vendas:
+    soma += venda
+
+media = soma / len(vendas)
+
+acima_media = 0
+
+for venda in vendas:
+    if venda > media:
+        acima_media += 1
+
+print("Maior venda:", maior)
+print("Menor venda:", menor)
+print("Média:", media)
+print("Vendas acima da média:", acima_media)
